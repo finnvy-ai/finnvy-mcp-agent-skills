@@ -1,0 +1,311 @@
+{
+  "name": "Monitor trade show exhibitors & B2B registries with Apify, OpenAI, Google Sheets & Slack",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## How it works\nCalls `finnvy/b2b-exhibitor-registry-scraper` on Apify via HTTP Request, filters valid company records, drafts a 2-bullet outreach brief with OpenAI (`gpt-4o-mini`), appends clean rows to Google Sheets, and notifies your team in Slack.\n\n## Who is this for\nEvent marketers, B2B sales teams, and lead-generation agencies tracking trade-show exhibitor lists and corporate registries (including evergreen GLEIF LEI entities).\n\n## Setup steps (~5 minutes)\n1. **Apify Credential:** In **Fetch Exhibitor Registry from Apify**, create a **Bearer Auth** credential (`Generic Credential Type -> Bearer Auth`) using your Apify API token.\n2. **OpenAI Credential:** Connect your OpenAI API key inside **OpenAI Chat Model (gpt-4o-mini)**.\n3. **Google Sheets & Slack:** Select your target spreadsheet in **Save Exhibitors to Google Sheets** and channel in **Send Exhibitor Alert to Slack**.\n4. **Test & Activate:** Click **Test workflow** once to confirm data mapping, then enable the schedule.\n\n## Requirements\n- Apify account (Free plan includes $5/mo credit)\n- OpenAI API key, Google Sheets account, and Slack workspace",
+        "height": 540,
+        "width": 460,
+        "color": 4
+      },
+      "id": "sticky-overview-1",
+      "name": "Sticky Note - Workflow Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -660,
+        -180
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### Step 1: Configure Target & Auth\nEdit `startUrls` (trade show directory URL or GLEIF API endpoint) inside **Fetch Exhibitor Registry from Apify**. Set `onlyNewOrChanged` to `true` after the first run for delta alerts.\n\nUse **Bearer Auth** credential (never paste raw API tokens in headers).",
+        "height": 200,
+        "width": 360,
+        "color": 3
+      },
+      "id": "sticky-config-2",
+      "name": "Sticky Note - Apify Setup",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        60,
+        -180
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### Step 2: Filter & AI Summary\nValidates non-empty records and summarizes each item using **OpenAI Chat Model (gpt-4o-mini)**.",
+        "height": 200,
+        "width": 360,
+        "color": 5
+      },
+      "id": "sticky-ai-3",
+      "name": "Sticky Note - Filter and AI Summary",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        480,
+        -180
+      ]
+    },
+    {
+      "parameters": {
+        "content": "### Step 3: Save & Notify\nLogs clean rows to **Google Sheets** and sends a formatted summary alert to **Slack**.",
+        "height": 200,
+        "width": 320,
+        "color": 6
+      },
+      "id": "sticky-output-4",
+      "name": "Sticky Note - Destinations",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        920,
+        -180
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 168
+            }
+          ]
+        }
+      },
+      "id": "node-schedule-1",
+      "name": "Weekly Exhibitor Registry Schedule",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -120,
+        140
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/finnvy~b2b-exhibitor-registry-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"expoPreset\": \"custom\",\n  \"startUrls\": [\n    {\n      \"url\": \"https://api.gleif.org/api/v1/lei-records?page[size]=10&filter[entity.legalAddress.country]=US\"\n    }\n  ],\n  \"maxItems\": 10,\n  \"includeCompanyDetails\": true,\n  \"onlyNewOrChanged\": false,\n  \"enableAiEnrichment\": false,\n  \"deltaNamespace\": \"n8n-exhibitors-weekly\"\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "node-apify-http-2",
+      "name": "Fetch Exhibitor Registry from Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        160,
+        140
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "cond-non-empty-1",
+              "leftValue": "={{ $json.companyName }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "node-filter-3",
+      "name": "Keep Valid Exhibitor Records",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        440,
+        140
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Summarize this newly discovered B2B exhibitor/company in 2 concise bullet points:\nCompany: {{ $json.companyName }}\nCountry: {{ $json.country }}\nWebsite: {{ $json.website }}\nDescription: {{ $json.description }}",
+        "messages": {
+          "messageValues": [
+            {
+              "message": "You are a concise B2B intelligence analyst. Return 2 clear, factual bullet points."
+            }
+          ]
+        }
+      },
+      "id": "node-llm-chain-4",
+      "name": "Summarize Exhibitor Profile with AI",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.4,
+      "position": [
+        700,
+        140
+      ]
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4o-mini"
+        },
+        "options": {
+          "temperature": 0.2
+        }
+      },
+      "id": "node-openai-model-4b",
+      "name": "OpenAI Chat Model (gpt-4o-mini)",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        700,
+        380
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "value": "",
+          "mode": "list",
+          "cachedResultName": "Select Google Sheet"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Sheet1"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [
+            "recordId"
+          ],
+          "schema": []
+        },
+        "options": {}
+      },
+      "id": "node-sheets-5",
+      "name": "Save Exhibitors to Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1020,
+        60
+      ]
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "value": "",
+          "mode": "list",
+          "cachedResultName": "Select Slack Channel"
+        },
+        "text": "=*New B2B Exhibitor:* {{ $('Fetch Exhibitor Registry from Apify').item.json.companyName }} ({{ $('Fetch Exhibitor Registry from Apify').item.json.country }})\nWebsite: {{ $('Fetch Exhibitor Registry from Apify').item.json.website || $('Fetch Exhibitor Registry from Apify').item.json.sourceUrl }}\n\n*AI Brief:*\n{{ $json.text }}",
+        "otherOptions": {}
+      },
+      "id": "node-slack-6",
+      "name": "Send Exhibitor Alert to Slack",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [
+        1020,
+        260
+      ]
+    }
+  ],
+  "connections": {
+    "Weekly Exhibitor Registry Schedule": {
+      "main": [
+        [
+          {
+            "node": "Fetch Exhibitor Registry from Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Exhibitor Registry from Apify": {
+      "main": [
+        [
+          {
+            "node": "Keep Valid Exhibitor Records",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Keep Valid Exhibitor Records": {
+      "main": [
+        [
+          {
+            "node": "Summarize Exhibitor Profile with AI",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "OpenAI Chat Model (gpt-4o-mini)": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Summarize Exhibitor Profile with AI",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Summarize Exhibitor Profile with AI": {
+      "main": [
+        [
+          {
+            "node": "Save Exhibitors to Google Sheets",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Send Exhibitor Alert to Slack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

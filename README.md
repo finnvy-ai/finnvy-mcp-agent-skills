@@ -13,6 +13,7 @@ Replace the placeholders below with your verified Zone B partner links before pu
 - **Apify Cloud ($5 Free Monthly Credit + Store Volume Discounts):** `https://apify.com?fpr=h9542r` *(e.g. `https://apify.com/finnvy?fpr=<YOUR_AFFILIATE_ID>`)*
 - **n8n Cloud / Self-Hosted (PartnerStack 30% Recurring):** `https://n8n.io`
 - **Clay GTM Data Tables (BYOK HTTP API Mode):** `https://clay.com?via=3fe2cd`
+- **Clone Live Clay Table Template (#08 25-Domain Sample):** **[Clone Live Clay Table Template ->](https://app.clay.com/shared-table/share_0tq50yj6fQVgG8AD9Gm)** *(Zero-Credit BYOK Workbook ready to duplicate in 1 click)*
 
 ---
 
@@ -27,7 +28,7 @@ Replace the placeholders below with your verified Zone B partner links before pu
 | **05** | `finnvy/us-global-regulatory-filings-licenses-api` | SEC/FDA/NPI-2 | `$15.00` | `$0.005` | Batch + Remote MCP | [05 Recipe](clay-recipes/05_us-global-regulatory-filings-licenses-api.md) |
 | **06** | `finnvy/shopify-store-catalog-price-monitor` | Shopify Price/Restock | `$3.50` | `$0.002` | Batch + Remote MCP | [06 Recipe](clay-recipes/06_shopify-store-catalog-price-monitor.md) |
 | **07** | `finnvy/appstore-reviews-sentiment-pain-api` | App Store Churn Pain | `$4.50` | `—` *(Batch Only)* | Batch + Remote MCP | [07 Recipe](clay-recipes/07_appstore-reviews-sentiment-pain-api.md) |
-| **08** | `finnvy/b2b-domain-techstack-company-enricher` | Domain & MX/RDAP | `$5.00` | `—` | `/mcp`, `POST /v1/enrich`, `GET /health` | [08 Recipe](clay-recipes/08_b2b-domain-techstack-company-enricher.md) |
+| **08** | `finnvy/b2b-domain-techstack-company-enricher` | Domain & MX/RDAP | `$5.00` | `—` | `/mcp`, `POST /v1/enrich`, `GET /health` | [08 Recipe](clay-recipes/08_b2b-domain-techstack-company-enricher.md) · [Clone Live Clay Table Template](https://app.clay.com/shared-table/share_0tq50yj6fQVgG8AD9Gm) |
 | **09** | `finnvy/google-news-brand-sentiment-monitor` | News & HN Sentiment | `$3.50` | `$0.002` | `/mcp`, `POST /v1/search`, `GET /health` | [09 Recipe](clay-recipes/09_google-news-brand-sentiment-monitor.md) |
 | **10** | `finnvy/website-sitemap-rag-markdown-crawler` | llms.txt & RAG Crawl | `$4.50` | `—` | `/mcp`, `POST /v1/extract`, `GET /health` | [10 Recipe](clay-recipes/10_website-sitemap-rag-markdown-crawler.md) |
 
@@ -48,13 +49,13 @@ Replace the placeholders below with your verified Zone B partner links before pu
 
 Designed for RevOps teams, outbound agencies, and competitive-intelligence leads who want ready-to-consume Clay tables or Slack/HubSpot feeds provisioned via isolated `deltaNamespace` schedules—no bespoke scraping code or engineering bottlenecks.
 
-| Package | Monthly Price | Included Scope | Delivery & Setup |
-| :--- | :---: | :--- | :--- |
-| **Tier 1: Single-Signal Clay Feed** | **`$750 / mo`** | **1 signal pipeline** of your choice (`#01`–`#10`) running on a **daily or weekly** schedule | Provisioned with dedicated `deltaNamespace`, `onlyNewOrChanged: true`, and direct push to your Clay table or Slack channel |
-| **Tier 2: Multi-Signal GTM Stack** | **`$1,450 / mo`** | **3 coordinated signal pipelines** (e.g., `#01` Exhibitors + `#04` Hiring Signals + `#08` Domain Enricher) | Unified Clay / HubSpot / Slack routing, automated deduplication, and `ai-processing` qualification tags enabled |
-| **Tier 3: Enterprise Competitive & Regulatory Radar** | **`$2,400 / mo`** | **5-source Competitive & Compliance Radar** (`#03` Tenders + `#05` SEC/FDA + `#06` Shopify + `#07` App Store + `#09` News) + **Dedicated MCP Setup** | Multi-client `deltaNamespace` isolation, Standby `/mcp` endpoint wiring for Claude/Cursor, and priority schedule monitoring |
+| Package | Monthly Price | Included Scope | Delivery & Setup | Order / Brief |
+| :--- | :---: | :--- | :--- | :---: |
+| **Tier 1: Single-Signal Clay Feed** | **`$750 / mo`** | **1 signal pipeline** of your choice (`#01`–`#10`) running on a **daily or weekly** schedule | Provisioned with dedicated `deltaNamespace`, `onlyNewOrChanged: true`, and direct push to your Clay table or Slack channel | [Request Starter ($750/mo) ->](https://tally.so/r/Dq1k8R) |
+| **Tier 2: Multi-Signal GTM Stack** | **`$1,450 / mo`** | **3 coordinated signal pipelines** (e.g., `#01` Exhibitors + `#04` Hiring Signals + `#08` Domain Enricher) | Unified Clay / HubSpot / Slack routing, automated deduplication, and `ai-processing` qualification tags enabled | [Request Growth ($1,450/mo) ->](https://tally.so/r/Dq1k8R) |
+| **Tier 3: Enterprise Competitive & Regulatory Radar** | **`$2,400 / mo`** | **5-source Competitive & Compliance Radar** (`#03` Tenders + `#05` SEC/FDA + `#06` Shopify + `#07` App Store + `#09` News) + **Dedicated MCP Setup** | Multi-client `deltaNamespace` isolation, Standby `/mcp` endpoint wiring for Claude/Cursor, and priority schedule monitoring | [Request Enterprise ($2,400/mo) ->](https://tally.so/r/Dq1k8R) |
 
-*Onboarding booking link (Zone B): `https://github.com/maeploy289-commits/finnvy-mcp-agent-skills/issues/new?title=Productized+Data+Feed+Inquiry`*
+**[Submit Custom B2B Data Feed & Clay/n8n Pipeline Brief ->](https://tally.so/r/Dq1k8R)** *(Private intake form — specify target domains, cadence, and delivery destination)*
 
 ---
 

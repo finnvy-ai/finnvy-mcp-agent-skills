@@ -1,7 +1,8 @@
 # 08. B2B Domain Tech-Stack, MX/SPF & RDAP Clay Recipe
 
 - **Actor:** `finnvy/b2b-domain-techstack-company-enricher`
-- **Apify Page:** `https://apify.com/finnvy/b2b-domain-techstack-company-enricher` *(Zone B affiliate placeholder: `https://apify.com?fpr=h9542r`)*
+- **Apify Page:** `https://apify.com/finnvy/b2b-domain-techstack-company-enricher` *(Zone B affiliate link: `https://apify.com?fpr=h9542r`)*
+- **1-Click Workbook:** **[Clone Live Clay Table Template ->](https://app.clay.com/shared-table/share_0tq50yj6fQVgG8AD9Gm)** *(Pre-loaded 25-domain sample table — duplicate to your workspace in 1 click, 0 Clay credits)*
 - **BYOK Credit Saver:** Calling Apify directly via Clay's **HTTP API** enrichment column uses your own Apify token (`$5/mo` free Apify credit included) and consumes **0 Clay Data Credits** per lookup.
 
 ---
@@ -74,3 +75,9 @@ For sub-2s row enrichment without spinning up a batch run, call your Actor's Sta
 - **Enable Conditional Run Formula in Clay:** Set the HTTP API column's *Only run if* formula so empty URLs/domains are skipped before making a request.
 - **Deduplicate Inputs Before Sending:** Apify PPE only charges for valid records saved (`$0` on unreachable domains/URLs).
 - **Use `onlyNewOrChanged: true` for Recurring Schedules:** Avoid re-paying for unchanged items across daily or weekly syncs.
+
+---
+
+## Need a Done-For-You Weekly/Daily B2B Signal Feed ($750–$2,400/mo)?
+
+Skip manual setup and maintenance—**[Submit Custom B2B Data Feed & Clay/n8n Pipeline Brief ->](https://tally.so/r/Dq1k8R)** *(Starter $750/mo · Growth $1,450/mo · Enterprise $2,400/mo)*.

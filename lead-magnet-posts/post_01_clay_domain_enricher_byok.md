@@ -12,6 +12,6 @@ We shipped an open-HTTP, zero-browser **B2B Domain Tech-Stack, MX/SPF & RDAP Enr
 - Full features (`webhookUrl` + `deltaNamespace` + `onlyNewOrChanged`) unlocked on the **Apify Free Plan** (`$5/mo` free credit = ~1,000 enriched domains/mo)
 - Native **MCP (`/mcp`)** + Standby REST endpoint (`POST /v1/enrich`)
 
-Want the **copy-paste Clay HTTP API JSON + sample CSV of 250 enriched SaaS domains**?
+Want the **1-click Cloneable Live Clay Table Template + copy-paste Clay HTTP API JSON + 25-domain sample CSV**?
 
-**Comment `"TECHSTACK"` below** and I'll send you the exact Clay recipe repo (`finnvy-mcp-agent-skills`).
+**Comment `"TECHSTACK"` below** and I'll DM you the live Clay template & exact recipe (`finnvy-mcp-agent-skills`).

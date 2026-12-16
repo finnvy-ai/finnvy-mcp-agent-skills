@@ -10,7 +10,7 @@ Production-ready **MCP Remote Tool Bundles**, **Copy-Paste Clay HTTP API / Webho
 
 Replace the placeholders below with your verified Zone B partner links before publishing externally:
 
-- **Apify Cloud ($5 Free Monthly Credit + Store Volume Discounts):** `https://apify.com/finnvy` *(e.g. `https://apify.com/finnvy?fpr=<YOUR_AFFILIATE_ID>`)*
+- **Apify Cloud ($5 Free Monthly Credit + Store Volume Discounts):** `https://apify.com?fpr=h9542r` *(e.g. `https://apify.com/finnvy?fpr=<YOUR_AFFILIATE_ID>`)*
 - **n8n Cloud / Self-Hosted (PartnerStack 30% Recurring):** `https://n8n.io`
 - **Clay GTM Data Tables (BYOK HTTP API Mode):** `https://clay.com?via=3fe2cd`
 

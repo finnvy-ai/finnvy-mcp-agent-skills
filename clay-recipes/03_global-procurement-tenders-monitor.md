@@ -1,7 +1,7 @@
 # 03. Global Government Tenders (EU/UK/WB) Clay Recipe
 
 - **Actor:** `finnvy/global-procurement-tenders-monitor`
-- **Apify Page:** `https://apify.com/finnvy/global-procurement-tenders-monitor` *(Zone B affiliate placeholder: `https://apify.com/finnvy`)*
+- **Apify Page:** `https://apify.com/finnvy/global-procurement-tenders-monitor` *(Zone B affiliate placeholder: `https://apify.com?fpr=h9542r`)*
 - **BYOK Credit Saver:** Calling Apify directly via Clay's **HTTP API** enrichment column uses your own Apify token (`$5/mo` free Apify credit included) and consumes **0 Clay Data Credits** per lookup.
 
 ---

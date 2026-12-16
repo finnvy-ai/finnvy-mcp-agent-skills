@@ -1,7 +1,7 @@
 # 04. APAC & Global Hiring Tech-Stack Signals Clay Recipe
 
 - **Actor:** `finnvy/apac-b2b-hiring-techstack-signals`
-- **Apify Page:** `https://apify.com/finnvy/apac-b2b-hiring-techstack-signals` *(Zone B affiliate placeholder: `https://apify.com/finnvy`)*
+- **Apify Page:** `https://apify.com/finnvy/apac-b2b-hiring-techstack-signals` *(Zone B affiliate placeholder: `https://apify.com?fpr=h9542r`)*
 - **BYOK Credit Saver:** Calling Apify directly via Clay's **HTTP API** enrichment column uses your own Apify token (`$5/mo` free Apify credit included) and consumes **0 Clay Data Credits** per lookup.
 
 ---

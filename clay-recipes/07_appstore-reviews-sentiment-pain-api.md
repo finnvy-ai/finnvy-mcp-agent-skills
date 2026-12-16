@@ -1,7 +1,7 @@
 # 07. Apple App Store 1-2★ Churn Pain Clay Recipe
 
 - **Actor:** `finnvy/appstore-reviews-sentiment-pain-api`
-- **Apify Page:** `https://apify.com/finnvy/appstore-reviews-sentiment-pain-api` *(Zone B affiliate placeholder: `https://apify.com/finnvy`)*
+- **Apify Page:** `https://apify.com/finnvy/appstore-reviews-sentiment-pain-api` *(Zone B affiliate placeholder: `https://apify.com?fpr=h9542r`)*
 - **BYOK Credit Saver:** Calling Apify directly via Clay's **HTTP API** enrichment column uses your own Apify token (`$5/mo` free Apify credit included) and consumes **0 Clay Data Credits** per lookup.
 
 ---

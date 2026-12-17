@@ -73,3 +73,12 @@ finnvy-mcp-agent-skills/
     ├── post_03_clay_techstack_drift_webhook.md
     └── post_04_rag_plus_enrichment_bundle.md
 ```
+
+---
+
+## Official n8n Community Node (Live on npm)
+
+Install **n8n-nodes-finnvy** directly inside self-hosted n8n (Settings -> Community Nodes -> Install):
+
+- **Package:** https://www.npmjs.com/package/n8n-nodes-finnvy
+- **Source Repo:** https://github.com/maeploy289-commits/n8n-nodes-finnvy

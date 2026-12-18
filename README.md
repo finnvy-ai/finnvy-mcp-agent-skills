@@ -81,4 +81,4 @@ finnvy-mcp-agent-skills/
 Install **n8n-nodes-finnvy** directly inside self-hosted n8n (Settings -> Community Nodes -> Install):
 
 - **Package:** https://www.npmjs.com/package/n8n-nodes-finnvy
-- **Source Repo:** https://github.com/maeploy289-commits/n8n-nodes-finnvy
+- **Source Repo:** https://github.com/finnvy-ai/n8n-nodes-finnvy

@@ -10,8 +10,8 @@ Production-ready **MCP Remote Tool Bundles**, **Copy-Paste Clay HTTP API / Webho
 
 Replace the placeholders below with your verified Zone B partner links before publishing externally:
 
-- **Apify Cloud ($5 Free Monthly Credit + Store Volume Discounts):** `https://apify.com?fpr=h9542r` *(e.g. `https://apify.com/finnvy?fpr=<YOUR_AFFILIATE_ID>`)*
-- **n8n Cloud / Self-Hosted (PartnerStack 30% Recurring):** `https://n8n.io`
+- **Apify Cloud ($5 Free Monthly Credit + Store Volume Discounts):** `https://apify.com?fpr=h9542r`
+- **n8n Cloud / Self-Hosted (Self-Hosted & Cloud Workflows):** `https://n8n.io`
 - **Clay GTM Data Tables (BYOK HTTP API Mode):** `https://clay.com?via=3fe2cd`
 - **Clone Live Clay Table Template (#08 25-Domain Sample):** **[Clone Live Clay Table Template ->](https://app.clay.com/shared-table/share_0tq50yj6fQVgG8AD9Gm)** *(Zero-Credit BYOK Workbook ready to duplicate in 1 click)*
 
@@ -22,10 +22,10 @@ Replace the placeholders below with your verified Zone B partner links before pu
 | # | Actor | Category | PPE Price (`/1k`) | Delta Scan | Standby / Native MCP | Clay Recipe |
 |:-:|:--|:--|--:|--:|:--:|:--|
 | **01** | `finnvy/b2b-exhibitor-registry-scraper` | Trade Shows & GLEIF | `$8.00` | `—` | Batch + Remote MCP | [01 Recipe](clay-recipes/01_b2b-exhibitor-registry-scraper.md) |
-| **02** | `finnvy/invoice-table-markdown-mcp` | PDF/XLSX to JSON/MD | `$15.00` *(Pure PPE)* | `—` | `/mcp`, `POST /v1/convert`, `GET /health` | [02 Recipe](clay-recipes/02_invoice-table-markdown-mcp.md) |
-| **03** | `finnvy/global-procurement-tenders-monitor` | EU/UK/WB Tenders | `$15.00` | `$0.005` | Batch + Remote MCP | [03 Recipe](clay-recipes/03_global-procurement-tenders-monitor.md) |
+| **02** | `finnvy/invoice-table-markdown-mcp` | PDF/XLSX to JSON/MD | `$5.00` *(Pure PPE)* | `—` | `/mcp`, `POST /v1/convert`, `GET /health` | [02 Recipe](clay-recipes/02_invoice-table-markdown-mcp.md) |
+| **03** | `finnvy/global-procurement-tenders-monitor` | EU/UK/WB Tenders | `$5.00` | `$0.005` | Batch + Remote MCP | [03 Recipe](clay-recipes/03_global-procurement-tenders-monitor.md) |
 | **04** | `finnvy/apac-b2b-hiring-techstack-signals` | Hiring & Tech Stack | `$5.00` | `—` | Batch + Remote MCP | [04 Recipe](clay-recipes/04_apac-b2b-hiring-techstack-signals.md) |
-| **05** | `finnvy/us-global-regulatory-filings-licenses-api` | SEC/FDA/NPI-2 | `$15.00` | `$0.005` | Batch + Remote MCP | [05 Recipe](clay-recipes/05_us-global-regulatory-filings-licenses-api.md) |
+| **05** | `finnvy/us-global-regulatory-filings-licenses-api` | SEC/FDA/NPI-2 | `$5.00` | `$0.005` | Batch + Remote MCP | [05 Recipe](clay-recipes/05_us-global-regulatory-filings-licenses-api.md) |
 | **06** | `finnvy/shopify-store-catalog-price-monitor` | Shopify Price/Restock | `$3.50` | `$0.002` | Batch + Remote MCP | [06 Recipe](clay-recipes/06_shopify-store-catalog-price-monitor.md) |
 | **07** | `finnvy/appstore-reviews-sentiment-pain-api` | App Store Churn Pain | `$4.50` | `—` *(Batch Only)* | Batch + Remote MCP | [07 Recipe](clay-recipes/07_appstore-reviews-sentiment-pain-api.md) |
 | **08** | `finnvy/b2b-domain-techstack-company-enricher` | Domain & MX/RDAP | `$5.00` | `—` | `/mcp`, `POST /v1/enrich`, `GET /health` | [08 Recipe](clay-recipes/08_b2b-domain-techstack-company-enricher.md) · [Clone Live Clay Table Template](https://app.clay.com/shared-table/share_0tq50yj6fQVgG8AD9Gm) |

@@ -4,9 +4,9 @@ Stop wiring 6 fragile scraper scripts for your AI coding or RevOps agent.
 
 With Apify Remote MCP (`https://mcp.apify.com`), you can connect multiple Pure-HTTP, `LIMITED_PERMISSIONS` tools in one config line:
 
-- **`finnvy/b2b-domain-techstack-company-enricher`** (`#08`): Live tech stack, Google Workspace/M365 MX, RDAP age, social links (`$5/1k`)
-- **`finnvy/website-sitemap-rag-markdown-crawler`** (`#10`): `llms.txt` + sitemap crawling into clean RAG Markdown chunks (`$4.50/1k`)
-- **`finnvy/invoice-table-markdown-mcp`** (`#02`): PDF/XLSX/DOCX tables into structured JSON + Markdown (`$15/1k` Pure PPE)
+- **`finnvy/b2b-domain-techstack-company-enricher`** (`#08`): Live tech stack, Google Workspace/M365 MX, RDAP age, social links (`$3.50/1k`)
+- **`finnvy/website-sitemap-rag-markdown-crawler`** (`#10`): `llms.txt` + sitemap crawling into clean RAG Markdown chunks (`$2.00/1k`)
+- **`finnvy/invoice-table-markdown-mcp`** (`#09`): PDF/XLSX/DOCX tables into structured JSON + Markdown (`$5.00/1k` Pure PPE)
 
 Every tool runs in 2–10s, stays under 512 MB RAM, exposes `/mcp` + zero-charge `GET /health`, and charges `$0` when upstream targets fail.
 

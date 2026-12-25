@@ -27,8 +27,8 @@
 - **Sync REST API with Budget Brake:** `POST https://api.apify.com/v2/acts/finnvy~us-global-regulatory-filings-licenses-api/run-sync-get-dataset-items?format=json&clean=true&maxTotalChargeUsd=1.00`
 - **n8n Community Node:** Install `n8n-nodes-finnvy@0.2.4` (`https://www.npmjs.com/package/n8n-nodes-finnvy`, self-hosted) or `@apify/n8n-nodes-apify` (n8n Cloud)
 
-## Get Started (Free Tier + Managed Option)
+## Get Started
 
-- **Start Free on Apify ($5/mo credit):** https://apify.com?fpr=h9542r
+- **Run on Apify Store ($5/mo free credit):** https://apify.com/finnvy
 - **Clone Live Clay BYOK Table:** https://app.clay.com/shared-table/share_0tq50yj6fQVgG8AD9Gm
-- **Need a Turnkey Managed Data Feed ($750–$2,400/mo)?** https://tally.so/r/Dq1k8R
+- **n8n Community Node (Self-Hosted):** https://www.npmjs.com/package/n8n-nodes-finnvy

@@ -1,7 +1,7 @@
 # 10. Website llms.txt & Sitemap RAG Markdown Clay Recipe
 
 - **Actor:** `finnvy/website-sitemap-rag-markdown-crawler`
-- **Apify Page:** `https://apify.com/finnvy/website-sitemap-rag-markdown-crawler` *(Zone B affiliate placeholder: `https://apify.com?fpr=h9542r`)*
+- **Apify Page:** `https://apify.com/finnvy/website-sitemap-rag-markdown-crawler`
 - **BYOK Credit Saver:** Calling Apify directly via Clay's **HTTP API** enrichment column uses your own Apify token (`$5/mo` free Apify credit included) and consumes **0 Clay Data Credits** per lookup.
 
 ---

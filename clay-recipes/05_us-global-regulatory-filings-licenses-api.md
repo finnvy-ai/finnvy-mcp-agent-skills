@@ -1,7 +1,7 @@
 # 05. SEC EDGAR, FDA 510(k), Recalls & NPI-2 Clay Recipe
 
 - **Actor:** `finnvy/us-global-regulatory-filings-licenses-api`
-- **Apify Page:** `https://apify.com/finnvy/us-global-regulatory-filings-licenses-api` *(Zone B affiliate placeholder: `https://apify.com?fpr=h9542r`)*
+- **Apify Page:** `https://apify.com/finnvy/us-global-regulatory-filings-licenses-api`
 - **BYOK Credit Saver:** Calling Apify directly via Clay's **HTTP API** enrichment column uses your own Apify token (`$5/mo` free Apify credit included) and consumes **0 Clay Data Credits** per lookup.
 
 ---

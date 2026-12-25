@@ -5,7 +5,7 @@ Most RevOps teams burn 2–5 Clay credits per row just to check:
 - Do they pay for **Google Workspace or Microsoft 365** (MX/SPF)?
 - How old is their domain via **official RDAP** + what is their verified **LinkedIn / GitHub**?
 
-We shipped an open-HTTP, zero-browser **B2B Domain Tech-Stack, MX/SPF & RDAP Enricher** (`finnvy/b2b-domain-techstack-company-enricher`) that plugs straight into Clay's HTTP API column at **`$2.00 / 1,000 domains`** (all-inclusive PPE, and **`$0`** for dead domains):
+We shipped an open-HTTP, zero-browser **B2B Domain Tech-Stack, MX/SPF & RDAP Enricher** (`finnvy/b2b-domain-techstack-company-enricher`) that plugs straight into Clay's HTTP API column at **`$2.00 / 1,000 domains`** (Pay-Per-Event + minimal 512 MB compute, and **`$0`** for dead domains):
 
 - Works with raw domains, subpage URLs, or work emails (`sales@company.com`)
 - Zero personal PII (100% public corporate DNS, RDAP, and homepage metadata)

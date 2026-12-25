@@ -16,6 +16,5 @@ Combine 2–3 **FINNVY** Set A Actors inside one Clay workbook using BYOK HTTP A
 2. Cross-check US federal filings via `finnvy/us-global-regulatory-filings-licenses-api` (**$4.00/1k**).
 3. Parse attached PDF spec/invoice tables via `finnvy/invoice-table-markdown-mcp` (**$2.50/1k**).
 
-- **Apify Free Credit ($5/mo):** https://apify.com?fpr=h9542r
+- **Apify Storefront ($5/mo free credit):** https://apify.com/finnvy
 - **Clay BYOK Template:** https://app.clay.com/shared-table/share_0tq50yj6fQVgG8AD9Gm
-- **Turnkey Multi-Signal Managed Feed ($1,450/mo):** https://tally.so/r/Dq1k8R

@@ -8,7 +8,7 @@ We built **Fast Website Content Crawler: `llms.txt`, Sitemap & RAG Markdown** (`
 2. Strips navbars, cookie banners, and boilerplate with Apache-2.0 **Trafilatura**
 3. Pre-splits clean Markdown into paragraph-aligned **`ragChunks`** (`chunkMaxChars`) ready for Pinecone, Qdrant, Supabase `pgvector`, or n8n
 4. Tracks **SHA-256 `contentHash`** (`onlyNewOrChanged: true`) so your weekly schedule only re-embeds pages that actually changed
-5. Native **MCP (`/mcp`)** + Standby `POST /v1/extract` (`$2.00 / 1,000` pages, `$0` on Cloudflare blocks)
+5. Native **MCP (`/mcp`)** + Standby `POST /v1/extract` (`$0.60 / 1,000` pages, `$0` on Cloudflare blocks)
 
 Want the **n8n + Claude MCP setup JSON + benchmark Markdown export**?
 
